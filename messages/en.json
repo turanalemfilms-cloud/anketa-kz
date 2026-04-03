@@ -1,0 +1,144 @@
+{
+  "common": {
+    "appName": "Anketa.kz",
+    "tagline": "AI-Powered Resume Platform",
+    "language": "Language",
+    "login": "Sign in",
+    "register": "Sign up",
+    "save": "Save",
+    "cancel": "Cancel",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit",
+    "download": "Download",
+    "edit": "Edit",
+    "delete": "Delete",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "pressEnter": "Press Enter",
+    "or": "or"
+  },
+  "landing": {
+    "heroTitle": "Create Your Resume in 10 Minutes",
+    "heroSubtitle": "Build a professional resume with AI or fill it in manually. Optimized to pass ATS screening systems.",
+    "manualTitle": "Fill Manually",
+    "manualDescription": "Step-by-step form to build your resume. We guide you at every step.",
+    "aiBriefTitle": "AI Brief",
+    "aiBriefDescription": "Write a short description about yourself — AI will create a professional resume for you.",
+    "startFree": "Start Free",
+    "howItWorks": "How It Works",
+    "step1Title": "Choose a Method",
+    "step1Desc": "Manual form or AI brief — pick what works best for you",
+    "step2Title": "Enter Your Info",
+    "step2Desc": "Personal details, education, experience, skills — all in one place",
+    "step3Title": "Get Your Resume",
+    "step3Desc": "Download in PDF or DOCX format. ATS-optimized."
+  },
+  "resume": {
+    "chooseMethod": "Choose How to Create Your Resume",
+    "atsToggle": "AI ATS Adaptation",
+    "atsDescription": "Optimizes your resume to pass company AI screening systems",
+    "atsEnabled": "ATS optimization enabled",
+    "atsDisabled": "ATS optimization disabled",
+    "preview": "Preview",
+    "exportPdf": "Download PDF",
+    "exportDocx": "Download DOCX"
+  },
+  "form": {
+    "personalInfo": {
+      "title": "Personal Information",
+      "description": "Enter your name and contact details",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "patronymic": "Middle Name",
+      "phone": "Phone",
+      "phonePlaceholder": "+7 7XX XXX XX XX",
+      "email": "Email",
+      "city": "City",
+      "cityPlaceholder": "Select a city",
+      "iin": "IIN",
+      "iinPlaceholder": "12 digits",
+      "desiredPosition": "Desired Position",
+      "desiredSalary": "Desired Salary (₸)"
+    },
+    "education": {
+      "title": "Education",
+      "description": "Enter your education details",
+      "institution": "Institution",
+      "degree": "Degree",
+      "fieldOfStudy": "Field of Study",
+      "startYear": "Start Year",
+      "endYear": "End Year",
+      "current": "Currently studying",
+      "addMore": "Add More",
+      "degrees": {
+        "bachelor": "Bachelor's",
+        "master": "Master's",
+        "phd": "PhD / Doctorate",
+        "college": "College",
+        "school": "High School",
+        "course": "Course / Certificate"
+      }
+    },
+    "experience": {
+      "title": "Work Experience",
+      "description": "Tell us about your work experience",
+      "company": "Company",
+      "position": "Position",
+      "description_field": "Description",
+      "descriptionPlaceholder": "Your key responsibilities and achievements",
+      "startDate": "Start Date",
+      "endDate": "End Date",
+      "current": "Currently working here",
+      "addMore": "Add More",
+      "noExperience": "No experience"
+    },
+    "skills": {
+      "title": "Skills",
+      "description": "Add your key professional skills",
+      "placeholder": "Type a skill...",
+      "addSkill": "Add",
+      "suggestions": "Suggestions"
+    },
+    "languages": {
+      "title": "Languages",
+      "description": "What languages do you speak?",
+      "language": "Language",
+      "level": "Level",
+      "addMore": "Add More",
+      "levels": {
+        "A1": "A1 — Beginner",
+        "A2": "A2 — Elementary",
+        "B1": "B1 — Intermediate",
+        "B2": "B2 — Upper Intermediate",
+        "C1": "C1 — Advanced",
+        "C2": "C2 — Proficient",
+        "native": "Native"
+      }
+    },
+    "aboutMe": {
+      "title": "About Me",
+      "description": "Write a short summary about yourself",
+      "placeholder": "I am an experienced professional...",
+      "charCount": "characters"
+    },
+    "atsToggle": {
+      "title": "AI Adaptation",
+      "description": "Companies use AI to screen resumes. This feature optimizes your resume to pass AI screening.",
+      "whatIsAts": "What is ATS?",
+      "atsExplanation": "ATS (Applicant Tracking System) is an automated screening system used by companies. It checks keywords, formatting, and structure in your resume.",
+      "enable": "Enable ATS optimization"
+    }
+  },
+  "aiBrief": {
+    "title": "Create Resume with AI Brief",
+    "description": "Write freely about yourself — AI will create a professional resume",
+    "placeholder": "Example: I have been working as an accountant for 5 years. I know Excel and 1C well. I live in Almaty. Graduated from KazNU with an economics degree.",
+    "generate": "Generate Resume",
+    "generating": "AI is creating your resume...",
+    "generatingTip": "Please wait a few seconds",
+    "editResult": "You can edit the result",
+    "regenerate": "Regenerate",
+    "useThis": "Use This Resume"
+  }
+}

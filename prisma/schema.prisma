@@ -1,0 +1,57 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String?  @unique
+  phone        String?  @unique
+  passwordHash String?
+  name         String?
+  locale       String   @default("ru")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  resumes      Resume[]
+}
+
+model Resume {
+  id             String       @id @default(cuid())
+  userId         String?
+  user           User?        @relation(fields: [userId], references: [id])
+  creationMethod String       // MANUAL | AI_BRIEF
+  status         String       @default("DRAFT") // DRAFT | COMPLETE | ARCHIVED
+  atsOptimized   Boolean      @default(false)
+  aiBrief        String?
+  locale         String       @default("ru")
+
+  personalInfo   Json
+  education      Json         @default("[]")
+  experience     Json         @default("[]")
+  skills         Json         @default("[]")
+  languages      Json         @default("[]")
+  aboutMe        String?
+  additionalInfo String?
+
+  atsContent     Json?
+
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+  exports        ResumeExport[]
+
+  @@index([userId])
+  @@index([createdAt])
+}
+
+model ResumeExport {
+  id        String   @id @default(cuid())
+  resumeId  String
+  resume    Resume   @relation(fields: [resumeId], references: [id], onDelete: Cascade)
+  format    String   // PDF | DOCX
+  fileUrl   String
+  createdAt DateTime @default(now())
+}
